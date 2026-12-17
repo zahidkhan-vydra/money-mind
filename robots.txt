@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moneymind.example.com/sitemap.xml
